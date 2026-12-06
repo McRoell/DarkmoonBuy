@@ -249,7 +249,7 @@ end
 local function CreateButton()
     button = CreateFrame("Button", "DMBuyButton", MerchantFrame, "UIPanelButtonTemplate")
     button:SetSize(140, 40)
-    button:SetPoint("TOPLEFT", MerchantFrame, "BOTTOMRIGHT", -140, 5)
+    button:SetPoint("TOPLEFT", MerchantFrame, "TOPRIGHT", -140, 35)
     button:SetText(BUYBUTTONTXT)
     button:SetScript("OnClick", function()
         ns.Buy()

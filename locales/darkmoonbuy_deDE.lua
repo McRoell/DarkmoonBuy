@@ -1,8 +1,4 @@
-<<<<<<< HEAD
--- Darkmoon Buy v 1.0
-=======
 -- Darkmoon Buy v 1.0.2
->>>>>>> 0.1.0.2
 if (GetLocale() == "deDE") then
 	DMBClientLanguage = "set";
 
@@ -14,10 +10,7 @@ if (GetLocale() == "deDE") then
   NOVENDOR    = "Kein Händlerfenster geöffnet";
   NOITEM      = " ist bei diesem Händler nicht verfügbar!";
   NONEED      = "Es wurde nichts aufgefüllt.";
-<<<<<<< HEAD
   NOBAGSPACE  = " – kein Platz in den Taschen, Kauf abgebrochen!";
-=======
->>>>>>> 0.1.0.2
   NOPROFESSION = "Keine passenden Berufe gelernt - es gibt nichts einzukaufen.";
 
     -- dmbuy qdate

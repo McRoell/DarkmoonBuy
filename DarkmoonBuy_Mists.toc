@@ -6,15 +6,9 @@
 ## SavedVariablesPerCharacter: DarkmoonBuyData
 ## Notes: A handy helper for buying materials for the Darkmoon Faire profession quests.
 ## Notes-deDE: Kleines Helferlein, zum Kaufen der Mats für die Berufsquests des Dunkelmond-Jahrmarkts.
-<<<<<<< HEAD
-## Version: 1.0.1 MoP Classic
-## X-Curse-Project-ID: 1805572
-## X-ReleaseDate: 2026-11-25
-=======
 ## Version: 1.0.2 MoP Classic
 ## X-Curse-Project-ID: 1805572
 ## X-ReleaseDate: 2026-12-06
->>>>>>> 0.1.0.2
 ## IconTexture: Interface\AddOns\DarkmoonBuy\dmbuyicon
 
 

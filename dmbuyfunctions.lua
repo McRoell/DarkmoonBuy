@@ -1,8 +1,4 @@
-<<<<<<< HEAD
--- Version 1.0
-=======
 -- Version 1.0.2
->>>>>>> 0.1.0.2
 
 local addonName, ns = ...
 
@@ -108,26 +104,11 @@ function ns.Buy()
         else
             local missing = targets[itemID] - C_Item.GetItemCount(itemID)
             if missing > 0 then
-<<<<<<< HEAD
-                -- BuyMerchantItem does not report success. Therefore the
-                -- stock is compared before and after the purchase: if it stays the same,
-                -- the bag was full (or the vendor's inventory has changed).
-                local before = C_Item.GetItemCount(itemID)
-                BuyMerchantItem(slot, missing)
-                local after = C_Item.GetItemCount(itemID)
-
-                if after <= before then
-                    local itemName = C_Item.GetItemNameByID(itemID) or itemID
-                    print(itemName .. NOBAGSPACE)
-                    break
-                end
-=======
                 -- BuyMerchantItem is asynchronous: the server confirms the
                 -- purchase after this call returns, so the item count here
                 -- still shows the old value. Request the amount and let the
                 -- event handle the result.
                 BuyMerchantItem(slot, missing)
->>>>>>> 0.1.0.2
                 bought = true
             end
         end
@@ -138,10 +119,6 @@ function ns.Buy()
     end
 end
 
-<<<<<<< HEAD
-=======
-
->>>>>>> 0.1.0.2
 -- Checks if Darkmoon Faire is taking place (s. /dmbuy isdm)
 function ns.IsDarkmoonFaireActive()
     local today = C_DateAndTime.GetCurrentCalendarTime().monthDay
@@ -265,11 +242,7 @@ end
 local function CreateButton()
     button = CreateFrame("Button", "DMBuyButton", MerchantFrame, "UIPanelButtonTemplate")
     button:SetSize(140, 40)
-<<<<<<< HEAD
-    button:SetPoint("TOPLEFT", MerchantFrame, "TOPRIGHT", -140, 35)
-=======
     button:SetPoint("TOPLEFT", MerchantFrame, "BOTTOMRIGHT", -140, 5)
->>>>>>> 0.1.0.2
     button:SetText(BUYBUTTONTXT)
     button:SetScript("OnClick", function()
         ns.Buy()

@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 -- Darkmoon Buy v 1.0
+=======
+-- Darkmoon Buy v 1.0.2
+>>>>>>> 0.1.0.2
 if not (DMBClientLanguage == "set") then
 	print("Darkmoon Buy loaded");
 
@@ -10,7 +14,10 @@ if not (DMBClientLanguage == "set") then
   NOVENDOR    = "Vendor window not open.";
   NOITEM      = " is not available from this vendor!";
   NONEED      = "Nothing was restocked";
+<<<<<<< HEAD
   NOBAGSPACE  = " – no space in bags, purchase aborted!";
+=======
+>>>>>>> 0.1.0.2
   NOPROFESSION = "No suitable professions learned - there is nothing to buy.";
 
     -- dmbuy qdate

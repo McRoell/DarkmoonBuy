@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 -- Version 1.0
+=======
+-- Version 1.0.2
+>>>>>>> 0.1.0.2
 -- "Database" might be a bit of a stretch, but somehow this is one after all. :)
 
 local _, ns = ...

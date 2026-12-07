@@ -13,6 +13,7 @@ ns.RULES = {
 
     { profession = 171, items = {                        -- Alchemy
         { item = 1645,  count = 5 },                     -- Moonberry Juice
+        { item = 19299, count = 5 },                     -- Fizzy Faire Drink
     }},
     { profession = 185, items = {                        -- Cooking
         { item = 30817, count = 5 },                     -- Simple Flour

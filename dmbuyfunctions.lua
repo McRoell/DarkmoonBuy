@@ -1,4 +1,4 @@
--- Version 1.0.2
+-- Version 1.0.3
 
 local addonName, ns = ...
 
@@ -242,7 +242,7 @@ end
 local function CreateButton()
     button = CreateFrame("Button", "DMBuyButton", MerchantFrame, "UIPanelButtonTemplate")
     button:SetSize(140, 40)
-    button:SetPoint("TOPLEFT", MerchantFrame, "BOTTOMRIGHT", -140, 5)
+    button:SetPoint("BOTTOMLEFT", MerchantFrame, "BOTTOMLEFT", 12, 34)
     button:SetText(BUYBUTTONTXT)
     button:SetScript("OnClick", function()
         ns.Buy()
